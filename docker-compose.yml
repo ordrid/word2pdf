@@ -1,0 +1,9 @@
+services:
+  word2pdf:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./generated_reports:/app/generated_reports
+    restart: unless-stopped
+
